@@ -1,0 +1,56 @@
+  @font-face {
+      font-family: Electro;
+      src: url("../assets/Font/Electroharmonix.otf");
+  }
+
+  body {
+      height: 100vh;
+      margin: 0;
+      background-image: url("../assets/Splash/Grass.png"), url("../assets/Splash/Grass2.png"), url("../assets/Splash/Tree.png"), url("../assets/Splash/Sky.png"), url("../assets/Splash/Mountain.png");
+      background-size: 110% 110%;
+      background-position: center;
+      overflow: hidden;
+  }
+
+  h1 {
+      margin: 0;
+      padding-top: 50px;
+      color: #fff3df;
+      font-family: Electro;
+      font-size: 130px;
+      text-align: center;
+  }
+
+  .img-btn {
+      position: absolute;
+      left: 50%;
+      top: 45%;
+      margin-left: -175px;
+  }
+
+  .img-btn img {
+      display: block;
+      width: 350px;
+      transition: transform 0.2s;
+  }
+
+  .img-btn:hover img {
+      transform: scale(1.05);
+  }
+
+  .leap {
+      animation: leap 0.8s forwards;
+  }
+
+  .hint {
+      position: absolute;
+      bottom: 10px;
+      width: 100%;
+      color: white;
+      text-align: center;
+  }
+
+  @keyframes leap {
+      40% { transform: scale(1.2, 0.7); }
+      100% { transform: scale(7); }
+  }

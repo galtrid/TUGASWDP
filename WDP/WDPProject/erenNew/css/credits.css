@@ -1,0 +1,102 @@
+  .sky {
+      position: relative;
+      height: 100vh;
+      min-height: 650px;
+      background: linear-gradient(#0a0e2e, #3a3568);
+      color: white;
+      overflow: hidden;
+  }
+
+  .star {
+      position: absolute;
+      width: 3px;
+      height: 3px;
+      background: white;
+      border-radius: 50%;
+      animation: twinkle 2s infinite alternate;
+  }
+
+  .moon {
+      position: absolute;
+      left: 10%;
+      top: 100px;
+      width: 220px;
+      height: 220px;
+      border-radius: 50%;
+      box-shadow: -30px 40px 0 #ffe9a8;
+  }
+
+  .moon img {
+      position: absolute;
+      left: 35px;
+      top: 120px;
+      width: 140px;
+  }
+
+  .roll {
+      position: absolute;
+      left: 45%;
+      right: 5%;
+      text-align: center;
+      text-shadow: 2px 2px 0 #141414;
+      animation: roll 25s linear infinite;
+  }
+
+  .roll h1 {
+      font-family: Electro, sans-serif;
+      font-size: 80px;
+      font-style: normal;
+  }
+
+  .roll h2 {
+      margin-top: 50px;
+      color: #8bb5dd;
+      font-size: 28px;
+  }
+
+  .roll p {
+      margin: 5px;
+      font-size: 20px;
+      font-weight: bold;
+  }
+
+  .parade {
+      position: absolute;
+      left: 0;
+      bottom: 45px;
+      display: flex;
+      align-items: flex-end;
+      width: max-content;
+      animation: walk 30s linear infinite;
+  }
+
+  .parade img {
+      height: 150px;
+      margin-right: 100px;
+      filter: brightness(0);
+  }
+
+  .cover-button {
+      position: absolute;
+      left: 10%;
+      bottom: 230px;
+  }
+
+  .footer {
+      margin-top: 0;
+  }
+
+  @keyframes twinkle {
+      from { opacity: 1; }
+      to { opacity: 0.1; }
+  }
+
+  @keyframes roll {
+      from { top: 100%; transform: translateY(0); }
+      to { top: 0; transform: translateY(-100%); }
+  }
+
+  @keyframes walk {
+      from { transform: translateX(-50%); }
+      to { transform: translateX(0); }
+  }

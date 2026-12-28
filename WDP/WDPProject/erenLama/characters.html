@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Characters</title>
+    <link rel="stylesheet" href="css/characters.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-links left">
+      <a href="lore.html">Lore</a>
+      <a href="characters.html" class="active">Characters</a>
+      <a href="world.html">World</a>
+    </div>
+
+    <a href="index.html" class="logo">TENSUWA</a>
+
+    <div class="nav-links">
+      <a href="predator.html">Predator</a>
+      <a href="guild.html">Guild</a>
+      <a href="credits.html">Credits</a>
+    </div>
+  </nav>
+
+
+<div class = "sections" id="dossier">
+  <button onclick="prev()">Prev</button>
+
+  <div class = "art">
+      <img id="color" src="assets/Characters/rimuru.png" alt="Color art">
+      <img id="manga" class = "manga" src="assets/Manga/m_rimuru.webp" alt="Manga art">
+  </div>
+
+  <div class = "info">
+      <p id="index">No. 01</p>
+      <h1 id="charName">Rimuwu</h1>
+      <p id="race">Slime - Demon Lord</p>
+      <p class = "quote" id="quote">Let's all get along and have fun!</p>
+
+      <p>Power</p>
+      <div class = "bar"><div class = "fill"></div></div>
+      <p>Magic</p>
+      <div class = "bar"><div class = "fill"></div></div>
+      <p>Speed</p>
+      <div class = "bar"><div class = "fill"></div></div>
+      <p>Brains</p>
+      <div class = "bar"><div class = "fill"></div></div>
+  </div>
+
+  <button onclick="next()">Next</button>
+</div>
+
+
+<div class = "cards">
+    <div class = "card" onclick="show(0)"><img src="assets/Scene/rimuru.webp" alt="Rimuwu"><p>Rimuwu</p></div>
+    <div class = "card" onclick="show(1)"><img src="assets/Scene/benimaru.webp" alt="Benimaru"><p>Benimaru</p></div>
+    <div class = "card" onclick="show(2)"><img src="assets/Scene/shion.webp" alt="Shion"><p>Shion</p></div>
+    <div class = "card" onclick="show(3)"><img src="assets/Scene/shuna.webp" alt="Shuna"><p>Shuna</p></div>
+    <div class = "card" onclick="show(4)"><img src="assets/Scene/gobta.webp" alt="Gobta"><p>Gobta</p></div>
+    <div class = "card" onclick="show(5)"><img src="assets/Scene/veldora.webp" alt="Veldora"><p>Veldora</p></div>
+</div>
+<script src="js/characters.js"></script>
+</body>
+</html>

@@ -1,0 +1,156 @@
+  body {
+      background-color: #0d1530;
+      background-image: none;
+      color: white;
+  }
+
+  .sections2 {
+      width: 1200px;
+      max-width: 96%;
+      margin: 0 auto;
+      padding: 110px 0 50px;
+  }
+
+  .score {
+      display: flex;
+      justify-content: space-between;
+      padding: 0 30px;
+      background: #141414;
+      font-family: Bangers, Impact, sans-serif;
+      font-size: 22px;
+      font-style: italic;
+  }
+
+  .score p {
+      margin: 12px 0;
+  }
+
+  .score b {
+      color: #8bb5dd;
+      font-weight: normal;
+  }
+
+  .arena {
+      display: flex;
+      justify-content: center;
+      align-items: flex-end;
+      gap: 25px;
+      margin-top: 20px;
+  }
+
+  .side {
+      width: 150px;
+      text-align: center;
+  }
+
+  .side img {
+      width: 150px;
+      height: 320px;
+      object-fit: contain;
+      filter: drop-shadow(6px 5px 0 #141414);
+  }
+
+  .game {
+      position: relative;
+  }
+
+  canvas {
+      display: block;
+      max-width: 100%;
+      background-image: url("../assets/World/cave.jpg");
+      background-size: cover;
+      border: 5px solid #141414;
+      box-shadow: 10px 10px 0 #141414;
+  }
+
+  #startButton, #startButton:hover {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      font-size: 30px;
+  }
+
+  .sage {
+      margin-top: 30px;
+      padding: 15px;
+      background: #141414;
+      font-weight: bold;
+      text-align: center;
+      border: 3px solid #8bb5dd;
+  }
+
+  .flyby {
+      position: relative;
+      height: 600px;
+      padding-top: 30px;
+      background: repeating-linear-gradient(#24305a 0 6px, #1a2448 6px 24px);
+      text-align: center;
+      border-top: 6px solid #141414;
+      border-bottom: 6px solid #141414;
+      overflow: hidden;
+  }
+
+  .flyby img {
+      position: absolute;
+      width: 500px;
+  }
+
+  #veldora {
+      top: 80px;
+      left: 100%;
+  }
+
+  #ranga {
+      bottom: 20px;
+      left: -500px;
+      transform: scaleX(-1);
+  }
+
+  #search {
+      width: 330px;
+      margin-right: 10px;
+      padding: 12px;
+      font-size: 16px;
+      border: 3px solid #141414;
+  }
+
+  .picked {
+      background: #d9232e;
+      color: white;
+  }
+
+  .skills {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr 1fr;
+      gap: 25px;
+      margin-top: 30px;
+  }
+
+  .skill {
+      padding: 20px;
+      background: white;
+      color: #141414;
+      border: 4px solid #141414;
+      box-shadow: 6px 6px 0 #8bb5dd;
+  }
+
+  .skill h3 {
+      font-size: 28px;
+  }
+
+  .locked {
+      background: lightgrey;
+      color: dimgrey;
+      box-shadow: 6px 6px 0 #141414;
+  }
+
+  @media (max-width: 1150px) {
+      .side {
+          display: none;
+      }
+
+      .skills {
+          grid-template-columns: 1fr 1fr;
+      }
+  }

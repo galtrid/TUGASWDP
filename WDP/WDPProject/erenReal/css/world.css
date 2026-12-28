@@ -1,0 +1,289 @@
+  @font-face {
+      font-family: Bangers;
+      src: url("../assets/Font/Bangers.ttf");
+  }
+
+  body {
+      margin: 0;
+      background: #f3eee6;
+      color: #141414;
+      font-family: "Segoe UI", Arial, sans-serif;
+  }
+
+  h1, h2 {
+      font-family: Bangers;
+      font-style: italic;
+      font-weight: normal;
+  }
+
+  .navbar {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 25px;
+      position: sticky;
+      top: 10px;
+      z-index: 10;
+      margin: 10px 100px;
+      padding: 10px 30px;
+      background: #f3eee6;
+      border: 3px solid #141414;
+      border-radius: 40px;
+      box-shadow: 5px 5px 0 #141414;
+  }
+
+  .nav-links {
+      display: flex;
+      gap: 25px;
+      flex: 1;
+  }
+
+  .left {
+      justify-content: flex-end;
+  }
+
+  .navbar a {
+      color: #141414;
+      font-family: Bangers;
+      font-size: 20px;
+      text-decoration: none;
+  }
+
+  .navbar a:hover, .navbar .active {
+      color: tomato;
+  }
+
+  .navbar .logo {
+      padding: 10px 25px;
+      background: #141414;
+      color: white;
+      border-radius: 30px;
+  }
+
+  .dropdown {
+      position: relative;
+  }
+
+  .menu {
+      display: none;
+      position: absolute;
+      width: 180px;
+      padding: 10px;
+      background: #f3eee6;
+      border: 3px solid #141414;
+  }
+
+  .menu a {
+      display: block;
+      padding: 5px;
+  }
+
+  .dropdown:hover .menu {
+      display: block;
+  }
+
+  .world {
+      position: relative;
+      height: 85vh;
+      min-height: 600px;
+      margin: 20px;
+      background: black;
+      overflow: hidden;
+      border: 4px solid #141414;
+  }
+
+  .bg {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0;
+      transition: opacity 1s;
+  }
+
+  .show {
+      opacity: 1;
+  }
+
+  .text {
+      position: absolute;
+      left: 50px;
+      top: 30px;
+      width: 550px;
+      color: white;
+      text-shadow: 2px 2px 0 black;
+  }
+
+  .text h1 {
+      font-size: 65px;
+      margin: 10px 0;
+  }
+
+  .story {
+      height: 80px;
+      padding: 20px;
+      background: white;
+      color: #141414;
+      text-shadow: none;
+      border-left: 10px solid grey;
+      font-family: Bangers;
+      font-size: 20px;
+  }
+
+  button {
+      padding: 10px 20px;
+      cursor: pointer;
+      background: white;
+      font-family: Bangers;
+      font-size: 18px;
+      border: 3px solid #141414;
+  }
+
+  .cards {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 20px;
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+  }
+
+  .card {
+      width: 150px;
+      background: #222;
+      color: white;
+      text-align: center;
+      border: 4px solid #222;
+      cursor: pointer;
+      transition: transform 0.2s;
+  }
+
+  .card:hover {
+      transform: scale(1.05);
+  }
+
+  .card img {
+      display: block;
+      width: 100%;
+      height: 80px;
+      object-fit: cover;
+  }
+
+  .card p {
+      margin: 5px 0;
+      font-size: 14px;
+      font-family: Bangers;
+  }
+
+  .map-box {
+      display: none;
+      position: fixed;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      background: #3a281c;
+      overflow: hidden;
+      cursor: grab;
+      z-index: 20;
+  }
+
+  .map {
+      position: absolute;
+      width: 1200px;
+      transform-origin: 0 0;
+  }
+
+  .map img {
+      display: block;
+      width: 100%;
+  }
+
+  .pin {
+      position: absolute;
+      transform: translate(-50%, -50%);
+      padding: 3px 8px;
+      background: #222;
+      color: white;
+      font-size: 12px;
+      border-radius: 10px;
+      cursor: pointer;
+      user-select: none;
+  }
+
+  .pin:hover {
+      background: tomato;
+  }
+
+  .mine {
+      background: royalblue;
+  }
+
+  .map-buttons {
+      position: absolute;
+      right: 20px;
+      top: 20px;
+  }
+
+  .hint {
+      position: absolute;
+      left: 50%;
+      bottom: 10px;
+      transform: translateX(-50%);
+      padding: 10px 20px;
+      background: #222;
+      color: white;
+      user-select: none;
+  }
+
+  .footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: relative;
+      margin-top: 80px;
+      padding: 30px 50px;
+      background: #141414;
+      color: white;
+  }
+
+  .footer a {
+      color: #8bb5dd;
+  }
+
+  .footer .back-button {
+      padding: 15px 25px;
+      background: tomato;
+      color: white;
+      text-decoration: none;
+  }
+
+  .wave {
+      position: absolute;
+      left: 0;
+      top: -30px;
+      width: 100%;
+      height: 31px;
+      background-image: radial-gradient(ellipse at bottom, #141414 65%, transparent 67%);
+      background-size: 200px 31px;
+      animation: wave 5s linear infinite;
+  }
+
+  .wave2 {
+      opacity: 0.4;
+      top: -45px;
+      height: 46px;
+      background-size: 300px 46px;
+      animation: wave2 10s linear infinite;
+  }
+
+  @keyframes wave {
+      from { background-position: 0 0; }
+      to { background-position: 200px 0; }
+  }
+
+  @keyframes wave2 {
+      from { background-position: 0 0; }
+      to { background-position: -300px 0; }
+  }

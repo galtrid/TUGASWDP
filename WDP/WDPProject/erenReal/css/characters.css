@@ -1,0 +1,247 @@
+  @font-face {
+      font-family: Bangers;
+      src: url("../assets/Font/Bangers.ttf");
+  }
+
+  body {
+      margin: 0;
+      background: #f3eee6;
+      color: #141414;
+      font-family: "Segoe UI", Arial, sans-serif;
+  }
+
+  h1, h2 {
+      font-family: Bangers;
+      font-style: italic;
+      font-weight: normal;
+  }
+
+  .navbar {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 25px;
+      position: sticky;
+      top: 10px;
+      z-index: 10;
+      margin: 10px 100px;
+      padding: 10px 30px;
+      background: #f3eee6;
+      border: 3px solid #141414;
+      border-radius: 40px;
+      box-shadow: 5px 5px 0 #141414;
+  }
+
+  .nav-links {
+      display: flex;
+      gap: 25px;
+      flex: 1;
+  }
+
+  .left {
+      justify-content: flex-end;
+  }
+
+  .navbar a {
+      color: #141414;
+      font-family: Bangers;
+      font-size: 20px;
+      text-decoration: none;
+  }
+
+  .navbar a:hover, .navbar .active {
+      color: tomato;
+  }
+
+  .navbar .logo {
+      padding: 10px 25px;
+      background: #141414;
+      color: white;
+      border-radius: 30px;
+  }
+
+  .dropdown {
+      position: relative;
+  }
+
+  .menu {
+      display: none;
+      position: absolute;
+      width: 180px;
+      padding: 10px;
+      background: #f3eee6;
+      border: 3px solid #141414;
+  }
+
+  .menu a {
+      display: block;
+      padding: 5px;
+  }
+
+  .dropdown:hover .menu {
+      display: block;
+  }
+
+  .sections {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 30px 50px;
+      margin: 20px;
+      background-color: grey;
+      transition: background-color 0.5s;
+      border: 4px solid #141414;
+  }
+
+  button {
+      padding: 10px 20px;
+      cursor: pointer;
+      background: white;
+      font-family: Bangers;
+      font-size: 18px;
+      border: 3px solid #141414;
+  }
+
+  .art {
+      position: relative;
+      width: 450px;
+      height: 500px;
+  }
+
+  .art img {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      transition: opacity 0.5s;
+  }
+
+  .art .manga {
+      opacity: 0;
+      filter: grayscale(1);
+  }
+
+  .art:hover img {
+      opacity: 0;
+  }
+
+  .art:hover .manga {
+      opacity: 1;
+  }
+
+  .info {
+      width: 450px;
+      padding: 20px 30px;
+      background: white;
+      border-radius: 0;
+      border: 4px solid #141414;
+      box-shadow: 8px 8px 0 #141414;
+  }
+
+  .info p, .info h1 {
+      margin: 5px 0;
+  }
+
+  .info .quote {
+      margin: 15px 0;
+      padding: 15px;
+      background: white;
+      border-radius: 30px;
+      border: 3px solid #141414;
+      font-family: Bangers;
+      font-size: 20px;
+  }
+
+  .bar {
+      height: 15px;
+      background: white;
+      border: 3px solid #141414;
+  }
+
+  .fill {
+      width: 0;
+      height: 100%;
+      background: grey;
+      transition: width 0.5s;
+  }
+
+  .cards {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      margin: 20px;
+  }
+
+  .card {
+      padding: 10px;
+      text-align: center;
+      border-radius: 0;
+      cursor: pointer;
+      border: 3px solid #141414;
+  }
+
+  .card img {
+      width: 100px;
+      height: 100px;
+      object-fit: contain;
+  }
+
+  .card p {
+      margin: 5px 0 0;
+      font-family: Bangers;
+  }
+
+  .card:hover, .picked {
+      background: white;
+  }
+
+  .footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: relative;
+      margin-top: 80px;
+      padding: 30px 50px;
+      background: #141414;
+      color: white;
+  }
+
+  .footer a {
+      color: #8bb5dd;
+  }
+
+  .footer .back-button {
+      padding: 15px 25px;
+      background: tomato;
+      color: white;
+      text-decoration: none;
+  }
+
+  .wave {
+      position: absolute;
+      left: 0;
+      top: -30px;
+      width: 100%;
+      height: 31px;
+      background-image: radial-gradient(ellipse at bottom, #141414 65%, transparent 67%);
+      background-size: 200px 31px;
+      animation: wave 5s linear infinite;
+  }
+
+  .wave2 {
+      opacity: 0.4;
+      top: -45px;
+      height: 46px;
+      background-size: 300px 46px;
+      animation: wave2 10s linear infinite;
+  }
+
+  @keyframes wave {
+      from { background-position: 0 0; }
+      to { background-position: 200px 0; }
+  }
+
+  @keyframes wave2 {
+      from { background-position: 0 0; }
+      to { background-position: -300px 0; }
+  }

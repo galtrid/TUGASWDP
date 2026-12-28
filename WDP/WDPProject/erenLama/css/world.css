@@ -1,0 +1,182 @@
+  body {
+      margin: 0;
+      background: #f3eee6;
+      color: #141414;
+      font-family: "Segoe UI", Arial, sans-serif;
+  }
+
+  .navbar {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 25px;                /* space between the logo and the links */
+      padding: 15px 30px;       /* space inside the box */
+      background: #222;
+      border-radius: 30px;
+  }
+
+  .nav-links {
+      display: flex;
+      gap: 10px;
+      flex: 1;                  /* both sides same width */
+  }
+
+  .left {
+      justify-content: flex-end;
+  }
+
+  .navbar a {
+      color: white;
+      text-decoration: none;
+  }
+
+  .navbar a:hover, .navbar .active {
+      color: tomato;
+  }
+
+  .world {
+      position: relative;
+      height: 85vh;
+      min-height: 600px;
+      margin: 20px;
+      background: black;
+      overflow: hidden;
+  }
+
+  .bg {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0;               /* only the one with "show" is visible */
+      transition: opacity 1s;
+  }
+
+  .show {
+      opacity: 1;
+  }
+
+  .text {
+      position: absolute;
+      left: 50px;
+      top: 30px;
+      width: 550px;
+      color: white;
+      text-shadow: 2px 2px 0 black;
+  }
+
+  .text h1 {
+      font-size: 50px;
+      margin: 10px 0;
+  }
+
+  .story {
+      height: 80px;
+      padding: 20px;
+      background: white;
+      color: #141414;
+      text-shadow: none;
+      border-left: 10px solid grey;     /* world.js changes the color */
+  }
+
+  button {
+      padding: 10px 20px;
+      cursor: pointer;
+  }
+
+  .cards {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 20px;
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+  }
+
+  .card {
+      width: 150px;
+      background: #222;
+      color: white;
+      text-align: center;
+      border: 4px solid #222;
+      cursor: pointer;
+      transition: transform 0.2s;
+  }
+
+  .card:hover {
+      transform: scale(1.05);
+  }
+
+  .card img {
+      display: block;
+      width: 100%;
+      height: 80px;
+      object-fit: cover;
+  }
+
+  .card p {
+      margin: 5px 0;
+      font-size: 14px;
+  }
+
+  /* world map */
+  .map-box {
+      display: none;            /* openMap() shows it */
+      position: fixed;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      background: #3a281c;
+      overflow: hidden;
+      cursor: grab;
+  }
+
+  .map {
+      position: absolute;
+      width: 1200px;
+      transform-origin: 0 0;    /* zoom from the top left corner */
+  }
+
+  .map img {
+      display: block;
+      width: 100%;
+  }
+
+  .pin {
+      position: absolute;
+      transform: translate(-50%, -50%);
+      padding: 3px 8px;
+      background: #222;
+      color: white;
+      font-size: 12px;
+      border-radius: 10px;
+      cursor: pointer;
+      user-select: none;
+  }
+
+  .pin:hover {
+      background: tomato;
+  }
+
+  .mine {
+      background: royalblue;
+  }
+
+  .map-buttons {
+      position: absolute;
+      right: 20px;
+      top: 20px;
+  }
+
+  .hint {
+      position: absolute;
+      left: 50%;
+      bottom: 10px;
+      transform: translateX(-50%);
+      padding: 10px 20px;
+      background: #222;
+      color: white;
+      user-select: none;
+  }

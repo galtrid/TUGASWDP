@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lore</title>
+    <link rel="stylesheet" href="css/lore.css">
+    <link rel="stylesheet" href="css/transition.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-links left">
+      <div class="dropdown">
+        <a href="lore.html" class="active">Lore</a>
+        <div class="menu">
+          <a href="lore.html#forest">Jura Forest</a>
+          <a href="lore.html#manga">Manga volumes</a>
+          <a href="lore.html#trailer">Trailer</a>
+          <a href="lore.html#story">The story so far</a>
+          <a href="lore.html#rules">Three rules</a>
+        </div>
+      </div>
+      <a href="characters.html">Characters</a>
+      <a href="world.html">World</a>
+    </div>
+
+    <a href="index.html" class="logo">TENSUWA</a>
+
+    <div class="nav-links">
+      <a href="predator.html">Predator</a>
+      <a href="guild.html">Guild</a>
+      <a href="credits.html">Credits</a>
+    </div>
+  </nav>
+
+
+<div class = "forest" id="forest">
+  <div class = "text">
+      <h1>Jura Forest</h1>
+      <p>Everyone here is alive. Click them!</p>
+  </div>
+
+  <div class = "card veldora" onclick="talk(this); shake()"><p class = "bubble">Kwahaha!</p><img src="assets/Scene/veldora.webp" alt="Veldora"></div>
+
+  <div class = "cards">
+      <div class = "card" onclick="talk(this)"><p class = "bubble">I will protect Tempest.</p><img src="assets/Scene/benimaru.webp" alt="Benimaru"></div>
+      <div class = "card" onclick="talk(this)"><p class = "bubble">Welcome home!</p><img src="assets/Scene/shuna.webp" alt="Shuna"></div>
+      <div class = "card" onclick="talk(this)"><p class = "bubble">Let's all get along!</p><img src="assets/Scene/rimuru.webp" alt="Rimuwu"></div>
+      <div class = "card" onclick="talk(this)"><p class = "bubble">Lunch is ready!</p><img src="assets/Scene/shion.webp" alt="Shion"></div>
+      <div class = "card" onclick="talk(this)"><p class = "bubble">I'm on it!</p><img src="assets/Scene/gobta.webp" alt="Gobta"></div>
+  </div>
+
+  <div class = "card slime" onclick="talk(this)"><p class = "bubble">Boing!</p><img src="assets/Manga/slime_alert.webp" alt="Slime"></div>
+</div>
+
+
+<div class = "sections">
+  <div class = "chapter">
+      <p>Chapter 01</p>
+      <h2>Reborn as a slime</h2>
+      <p>Satoru wakes up as a small blue slime in a sealed cave. He takes the name Rimuwu and builds a home for every monster.</p>
+  </div>
+</div>
+
+
+<div class = "sections" id="manga">
+  <div class = "chapter">
+      <h2>Pick a volume</h2>
+      <div class = "volumes">
+          <img class = "volume" onclick="show(0)" src="assets/Manga/vol01.jpg" alt="Volume 1">
+          <img class = "volume" onclick="show(1)" src="assets/Manga/vol02.jpg" alt="Volume 2">
+          <img class = "volume" onclick="show(2)" src="assets/Manga/vol03.jpg" alt="Volume 3">
+          <img class = "volume" onclick="show(3)" src="assets/Manga/vol04.jpg" alt="Volume 4">
+          <img class = "volume" onclick="show(4)" src="assets/Manga/vol05.jpg" alt="Volume 5">
+          <img class = "volume" onclick="show(5)" src="assets/Manga/vol06.jpg" alt="Volume 6">
+          <img class = "volume" onclick="show(6)" src="assets/Manga/vol07.jpg" alt="Volume 7">
+          <img class = "volume" onclick="show(7)" src="assets/Manga/vol08.jpg" alt="Volume 8">
+          <img class = "volume" onclick="show(8)" src="assets/Manga/vol09.jpg" alt="Volume 9">
+          <img class = "volume" onclick="show(9)" src="assets/Manga/vol10.jpg" alt="Volume 10">
+      </div>
+      <p id="volumeName">Vol. 1</p>
+      <button onclick="prev()">Prev</button>
+      <button onclick="next()">Next</button>
+  </div>
+</div>
+
+
+<div class = "sections" id="trailer">
+  <div class = "chapter trailer">
+      <h2>Season 1 trailer</h2>
+      <video src="assets/Video/That%20Time%20I%20Got%20Reincarnated%20as%20a%20Slime%20Season%201%20Trailer.mp4" controls></video>
+  </div>
+</div>
+
+
+<div class = "sections" id="story">
+  <div class = "chapter">
+      <h2>The story so far</h2>
+      <div class = "panels">
+          <div class = "panel wide"><img src="assets/Scenes/cave.jpg" alt="Cave"><p>He wakes up in the dark as a slime.</p></div>
+          <div class = "panel"><img src="assets/Scenes/shizu.jpg" alt="Shizu"><p>He meets Shizu in the forest.</p></div>
+          <div class = "panel"><img src="assets/Scenes/ranga.jpg" alt="Ranga"><p>Ranga becomes his friend.</p></div>
+          <div class = "panel wide"><img src="assets/Scenes/ogres.jpg" alt="Ogres"><p>The ogres join him and Tempest grows.</p></div>
+      </div>
+  </div>
+</div>
+
+
+<div class = "sections" id="rules">
+  <img src="assets/Manga/m_slime.webp" alt="Slime">
+  <div class = "rules">
+      <h2>Three rules of Tempest</h2>
+      <p>1. Do not attack humans.</p>
+      <p>2. Do not fight among yourselves.</p>
+      <p>3. Do not look down on other races.</p>
+  </div>
+</div>
+
+
+<div class = "footer">
+  <div class = "wave wave2"></div>
+  <div class = "wave"></div>
+  <div>
+      <h2>To be continued - <a href="characters.html">Chapter 02</a></h2>
+      <p>TensuWA, made for the web design project.</p>
+  </div>
+  <a href="index.html" class="back-button">Back to cover</a>
+</div>
+
+<div id="ink"></div>
+<script src="js/transition.js"></script>
+<script src="js/lore.js"></script>
+</body>
+</html>

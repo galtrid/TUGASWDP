@@ -1,0 +1,152 @@
+  .sections {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      min-height: 100vh;
+      padding: 110px 40px 40px;
+      background-color: grey;
+      background-image: repeating-conic-gradient(rgba(255, 255, 255, 0.3) 0deg 4deg, transparent 4deg 12deg);
+      transition: background-color 0.5s;
+  }
+
+  .art {
+      position: relative;
+      width: 450px;
+      height: 540px;
+  }
+
+  .art img {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      filter: drop-shadow(10px 8px 0 #141414);
+      transition: opacity 0.5s;
+  }
+
+  .art .manga {
+      opacity: 0;
+      filter: grayscale(1) drop-shadow(10px 8px 0 #141414);
+  }
+
+  .art:hover img {
+      opacity: 0;
+  }
+
+  .art:hover .manga {
+      opacity: 1;
+  }
+
+  .info {
+      width: 530px;
+      padding: 30px 40px;
+      background: white;
+      border: 4px solid #141414;
+      box-shadow: 12px 12px 0 #141414;
+      transform: rotate(1.5deg);
+  }
+
+  #index {
+      margin: 0;
+      font-family: Bangers, Impact, sans-serif;
+      font-size: 20px;
+      letter-spacing: 3px;
+  }
+
+  .info h1 {
+      margin: 5px 0;
+  }
+
+  .info .quote {
+      margin: 20px 0;
+      padding: 18px 25px;
+      font-family: Bangers, Impact, sans-serif;
+      font-size: 22px;
+      font-style: italic;
+      border: 3px solid #141414;
+      border-radius: 30px;
+  }
+
+  .stat {
+      display: flex;
+      align-items: center;
+      margin: 12px 0;
+  }
+
+  .stat p {
+      width: 80px;
+      margin: 0;
+      font-family: Bangers, Impact, sans-serif;
+      font-size: 18px;
+      font-style: italic;
+  }
+
+  .bar {
+      flex: 1;
+      height: 18px;
+      background-image: radial-gradient(#141414 1px, transparent 1px);
+      background-size: 5px 5px;
+      border: 3px solid #141414;
+  }
+
+  .fill {
+      width: 0;
+      height: 100%;
+      background: grey;
+      transition: width 0.5s;
+  }
+
+  .cards {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin: 40px 20px;
+  }
+
+  .card {
+      width: 140px;
+      padding: 10px;
+      background: white;
+      text-align: center;
+      border: 3px solid #141414;
+      box-shadow: 5px 5px 0 #141414;
+      cursor: pointer;
+      transition: transform 0.2s;
+  }
+
+  .card img {
+      width: 100px;
+      height: 100px;
+      object-fit: cover;
+      object-position: top;
+      filter: grayscale(1);
+  }
+
+  .card p {
+      margin: 5px 0 0;
+      font-family: Bangers, Impact, sans-serif;
+      font-size: 18px;
+      font-style: italic;
+  }
+
+  .card:hover, .picked {
+      transform: translateY(-8px);
+  }
+
+  .card:hover img, .picked img {
+      filter: grayscale(0);
+  }
+
+  .picked {
+      color: #d9232e;
+      border-color: #d9232e;
+  }
+
+  @media (max-width: 1050px) {
+      .sections {
+          flex-wrap: wrap;
+          justify-content: center;
+          gap: 20px;
+      }
+  }

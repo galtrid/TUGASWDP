@@ -1,0 +1,55 @@
+  #ink {
+      display: none;
+      justify-content: center;
+      align-items: center;
+      position: fixed;
+      left: 0;
+      top: 0;
+      z-index: 30;
+      width: 100%;
+      height: 100%;
+      background: #141414;
+      color: white;
+      font-size: 100px;
+      font-weight: bold;
+  }
+
+  #ink.slash {
+      display: flex;
+      animation: slash 0.5s;
+  }
+
+  #ink.zoom {
+      display: flex;
+      animation: zoom 0.5s;
+  }
+
+  #ink.flip {
+      display: flex;
+      animation: flip 0.5s;
+  }
+
+  #ink.iris {
+      display: flex;
+      animation: iris 0.5s;
+  }
+
+  @keyframes slash {
+      from { transform: translateX(-150%) skewX(-30deg); }
+      to { transform: translateX(0) skewX(0); }
+  }
+
+  @keyframes zoom {
+      from { transform: scale(0); }
+      to { transform: scale(1); }
+  }
+
+  @keyframes flip {
+      from { transform: rotateY(90deg); }
+      to { transform: rotateY(0); }
+  }
+
+  @keyframes iris {
+      from { clip-path: circle(0); }
+      to { clip-path: circle(100%); }
+  }

@@ -1,0 +1,350 @@
+  @font-face {
+      font-family: Bangers;
+      src: url("../assets/Font/Bangers.ttf");
+  }
+
+  body {
+      margin: 0;
+      background: #f3eee6;
+      color: #141414;
+      font-family: "Segoe UI", Arial, sans-serif;
+  }
+
+  h1, h2 {
+      font-family: Bangers;
+      font-style: italic;
+      font-weight: normal;
+  }
+
+  .navbar {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 25px;
+      position: sticky;
+      top: 10px;
+      z-index: 10;
+      margin: 10px 100px;
+      padding: 10px 30px;
+      background: #f3eee6;
+      border: 3px solid #141414;
+      border-radius: 40px;
+      box-shadow: 5px 5px 0 #141414;
+  }
+
+  .nav-links {
+      display: flex;
+      gap: 25px;
+      flex: 1;
+  }
+
+  .left {
+      justify-content: flex-end;
+  }
+
+  .navbar a {
+      color: #141414;
+      font-family: Bangers;
+      font-size: 20px;
+      text-decoration: none;
+  }
+
+  .navbar a:hover, .navbar .active {
+      color: tomato;
+  }
+
+  .navbar .logo {
+      padding: 10px 25px;
+      background: #141414;
+      color: white;
+      border-radius: 30px;
+  }
+
+  .dropdown {
+      position: relative;
+  }
+
+  .menu {
+      display: none;
+      position: absolute;
+      width: 180px;
+      padding: 10px;
+      background: #f3eee6;
+      border: 3px solid #141414;
+  }
+
+  .menu a {
+      display: block;
+      padding: 5px;
+  }
+
+  .dropdown:hover .menu {
+      display: block;
+  }
+
+  html {
+      scroll-padding-top: 90px;
+  }
+
+  .sections {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 30px 50px;
+      margin: 20px;
+      background-color: white;
+      border: 4px solid #141414;
+  }
+
+  .forest {
+      position: relative;
+      height: 85vh;
+      min-height: 600px;
+      margin: 20px;
+      background-image: url("../assets/Splash/Grass.png"), url("../assets/Splash/Grass2.png"), url("../assets/Splash/Tree.png"), url("../assets/Splash/Sky.png"), url("../assets/Splash/Mountain.png");
+      background-size: 110% 110%;
+      background-position: center;
+      border: 4px solid #141414;
+      overflow: hidden;
+  }
+
+  .text {
+      position: absolute;
+      left: 50px;
+      top: 20px;
+      color: white;
+      text-shadow: 3px 3px 0 #141414;
+  }
+
+  .text h1 {
+      margin: 0;
+      font-size: 70px;
+  }
+
+  .cards {
+      display: flex;
+      justify-content: space-around;
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 30px;
+  }
+
+  .card {
+      position: relative;
+      cursor: pointer;
+  }
+
+  .card img {
+      height: 280px;
+  }
+
+  .bubble {
+      display: none;
+      position: absolute;
+      left: 0;
+      top: -70px;
+      width: 120px;
+      padding: 10px;
+      background: white;
+      font-family: Bangers;
+      text-align: center;
+      border: 3px solid #141414;
+      border-radius: 20px;
+  }
+
+  .talk {
+      animation: jump 0.5s;
+  }
+
+  .talk .bubble {
+      display: block;
+  }
+
+  .veldora {
+      position: absolute;
+      top: 90px;
+      animation: fly 15s linear infinite;
+  }
+
+  .veldora img {
+      height: 170px;
+  }
+
+  .slime {
+      position: absolute;
+      bottom: 10px;
+      animation: walk 10s linear infinite alternate;
+  }
+
+  .slime img {
+      height: 80px;
+      animation: hop 0.5s infinite alternate;
+  }
+
+  .shake {
+      animation: shake 0.4s;
+  }
+
+  @keyframes jump {
+      50% { transform: translateY(-50px); }
+  }
+
+  @keyframes fly {
+      from { left: 100%; }
+      to { left: -300px; }
+  }
+
+  @keyframes walk {
+      from { left: 5%; }
+      to { left: 85%; }
+  }
+
+  @keyframes hop {
+      from { transform: translateY(0); }
+      to { transform: translateY(-40px); }
+  }
+
+  @keyframes shake {
+      25% { transform: translateX(-15px); }
+      50% { transform: translateX(15px); }
+      75% { transform: translateX(-15px); }
+  }
+
+  .chapter {
+      margin: auto;
+      text-align: center;
+  }
+
+  .chapter h2 {
+      font-size: 40px;
+      margin: 10px;
+  }
+
+  button {
+      padding: 10px 20px;
+      background: white;
+      font-family: Bangers;
+      font-size: 18px;
+      border: 3px solid #141414;
+      cursor: pointer;
+  }
+
+  .volumes {
+      position: relative;
+      width: 1000px;
+      height: 340px;
+      perspective: 1000px;
+      overflow: hidden;
+  }
+
+  .volume {
+      position: absolute;
+      left: 400px;
+      top: 20px;
+      width: 200px;
+      height: 300px;
+      cursor: pointer;
+      transition: transform 0.5s;
+  }
+
+  .trailer video {
+      width: 800px;
+      height: 450px;
+      background: black;
+  }
+
+  .panels {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 20px;
+      width: 1000px;
+  }
+
+  .panel {
+      height: 280px;
+      border: 4px solid #141414;
+      opacity: 0;
+      transition: opacity 1s;
+  }
+
+  .panel img {
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+  }
+
+  .panel p {
+      margin: 10px;
+  }
+
+  .wide {
+      grid-column: span 2;
+  }
+
+  .show {
+      opacity: 1;
+  }
+
+  .rules {
+      width: 550px;
+  }
+
+  .rules p {
+      padding: 20px 30px;
+      font-family: Bangers;
+      font-size: 25px;
+      border: 4px solid #141414;
+      border-radius: 40px;
+  }
+
+  .footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: relative;
+      margin-top: 80px;
+      padding: 30px 50px;
+      background: #141414;
+      color: white;
+  }
+
+  .footer a {
+      color: #8bb5dd;
+  }
+
+  .footer .back-button {
+      padding: 15px 25px;
+      background: tomato;
+      color: white;
+      text-decoration: none;
+  }
+
+  .wave {
+      position: absolute;
+      left: 0;
+      top: -30px;
+      width: 100%;
+      height: 31px;
+      background-image: radial-gradient(ellipse at bottom, #141414 65%, transparent 67%);
+      background-size: 200px 31px;
+      animation: wave 5s linear infinite;
+  }
+
+  .wave2 {
+      opacity: 0.4;
+      top: -45px;
+      height: 46px;
+      background-size: 300px 46px;
+      animation: wave2 10s linear infinite;
+  }
+
+  @keyframes wave {
+      from { background-position: 0 0; }
+      to { background-position: 200px 0; }
+  }
+
+  @keyframes wave2 {
+      from { background-position: 0 0; }
+      to { background-position: -300px 0; }
+  }

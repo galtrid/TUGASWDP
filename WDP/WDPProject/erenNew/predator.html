@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Predator | TensuWA</title>
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/predator.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-links">
+      <div class="dropdown">
+        <a href="lore.html"><small>01</small> Lore</a>
+        <div class="dropdown-menu">
+          <a href="lore.html#forest">Jura forest</a>
+          <a href="lore.html#manga">Manga volumes</a>
+          <a href="lore.html#trailer">Trailer</a>
+          <a href="lore.html#story">The story so far</a>
+          <a href="lore.html#rules">Three rules of Tempest</a>
+        </div>
+      </div>
+      <a href="characters.html"><small>02</small> Characters</a>
+      <a href="world.html"><small>03</small> World</a>
+    </div>
+
+    <a href="index.html" class="logo"><img src="assets/Splash/rimuwu.png" alt=""> TENSUWA</a>
+
+    <div class="nav-links">
+      <a href="predator.html" class="active"><small>04</small> Predator</a>
+      <a href="guild.html"><small>05</small> Guild</a>
+      <a href="credits.html"><small>06</small> Credits</a>
+    </div>
+  </nav>
+
+
+<div class = "sections2">
+  <p class = "tag">Chapter 04</p>
+  <h1>Predator</h1>
+  <div class = "score">
+      <p>Score: <b id="score">0</b></p>
+      <p>Best: <b id="best">0</b></p>
+      <p>Combo: <b id="combo">0</b></p>
+      <p>Level: <b id="level">1</b></p>
+      <p>Lives: <b id="lives">3</b></p>
+  </div>
+
+  <div class = "arena">
+      <div class = "side">
+          <p class = "bubble" id="shunaSay">Good luck!</p>
+          <img src="assets/Scene/shuna.webp" alt="Shuna">
+      </div>
+
+      <div class = "game">
+          <canvas id="game" width="800" height="450"></canvas>
+          <button class = "red" id="startButton" onclick="startGame()">Start</button>
+      </div>
+
+      <div class = "side">
+          <p class = "bubble" id="benimaruSay">Show them your power!</p>
+          <img src="assets/Scene/benimaru.webp" alt="Benimaru">
+      </div>
+  </div>
+  <p class = "sage">Great Sage: <span id="sage">Move with the left and right arrow keys. Jump with the up arrow or space.</span></p>
+</div>
+
+
+<div class = "flyby" id="flyby">
+  <h2>Scroll down... something is coming</h2>
+  <img id="veldora" src="assets/Scene/veldora.webp" alt="Veldora">
+  <img id="ranga" src="assets/Scene/ranga.webp" alt="Ranga">
+</div>
+
+
+<div class = "sections2">
+  <h2>Great Sage skills</h2>
+  <input id="search" type="text" placeholder="Search skill or user..." oninput="showSkills()">
+  <button class = "tier picked" onclick="pickTier(this)">All</button>
+  <button class = "tier" onclick="pickTier(this)">Ultimate</button>
+  <button class = "tier" onclick="pickTier(this)">Unique</button>
+  <button class = "tier" onclick="pickTier(this)">Extra</button>
+  <button class = "tier" onclick="pickTier(this)">Magic</button>
+  <div class = "skills" id="skills"></div>
+</div>
+
+
+<footer class = "footer">
+  <div class = "wave back"></div>
+  <div class = "wave"></div>
+  <div>
+      <h2>To be continued - <a href="guild.html">Chapter 05</a></h2>
+      <p>TensuWA, a fan website. Original story by Fuse, Mitz Vah, and Taiki Kawakami / Kodansha.</p>
+  </div>
+  <a href="index.html" class = "button red">Back to cover</a>
+</footer>
+
+<script src="js/common.js"></script>
+<script src="js/predator.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lore | TensuWA</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="">
+  <header id="navbar"></header>
+  <main>
+    <section id="forest" class="forest">
+      <div class="box fill">FOREST BACKGROUND</div>
+      <div class="section-head"><span class="tag">Color page</span><h1>Jura Forest</h1><p>Click a character.</p></div>
+      <button class="box npc veldora" data-say="Kwahaha!">VELDORA</button>
+      <button class="box npc hopper" data-say="Boing!">SLIME</button>
+      <div class="npc-row">
+        <button class="box npc" data-say="I will protect Tempest.">BENIMARU</button>
+        <button class="box npc" data-say="Welcome!">SHUNA</button>
+        <button class="box npc" data-say="Let's get along.">RIMUWU</button>
+        <button class="box npc" data-say="Lunch is ready!">SHION</button>
+        <button class="box npc" data-say="I'm on it!">GOBTA</button>
+      </div>
+    </section>
+
+    <section class="wrap tobira"><span class="tag">Chapter 01</span><h2>Chapter title goes here</h2><p>Short introduction goes here.</p></section>
+
+    <section id="manga" class="wrap">
+      <span class="tag">The manga</span><h2>Pick a volume</h2>
+      <div class="coverflow" id="coverflow"></div>
+      <div class="center"><button class="btn" id="prevVol">Prev</button> <b id="volName">Vol. 01</b> <button class="btn" id="nextVol">Next</button></div>
+    </section>
+
+    <section id="trailer" class="wrap">
+      <span class="tag">Trailer</span><h2>Season 1 trailer</h2>
+      <!-- Put your file in assets/ then add: src="assets/trailer.mp4" -->
+      <video class="video" controls></video>
+    </section>
+
+    <section id="story" class="wrap">
+      <span class="tag">The story so far</span><h2>From slime to demon lord</h2>
+      <div class="panels">
+        <div class="box panel wide">PANEL 1</div><div class="box panel">PANEL 2</div>
+        <div class="box panel">PANEL 3</div><div class="box panel wide">PANEL 4</div>
+      </div>
+    </section>
+
+    <section id="rules" class="wrap">
+      <span class="tag">Rimuwu's rules</span><h2>Three rules of Tempest</h2>
+      <div class="two-col">
+        <div class="box tall">SLIME ART</div>
+        <ol class="rules"><li>Do not attack humans.</li><li>Do not fight among yourselves.</li><li>Do not look down on other races.</li></ol>
+      </div>
+    </section>
+  </main>
+  <footer id="footer"></footer>
+  <script src="js/common.js"></script>
+  <script src="js/lore.js"></script>
+</body>
+</html>

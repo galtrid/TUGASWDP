@@ -1,0 +1,13 @@
+# Only WDP and wdp3 belong in this repo
+/*
+!/.gitignore
+!/WDP/
+!/wdp3/
+
+node_modules/
+*.zip
+*.exe
+*.pdf
+*.docx
+~$*
+!/wdp3/WDPH3.docx

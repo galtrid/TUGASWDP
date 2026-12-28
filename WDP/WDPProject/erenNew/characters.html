@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Characters | TensuWA</title>
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/characters.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-links">
+      <div class="dropdown">
+        <a href="lore.html"><small>01</small> Lore</a>
+        <div class="dropdown-menu">
+          <a href="lore.html#forest">Jura forest</a>
+          <a href="lore.html#manga">Manga volumes</a>
+          <a href="lore.html#trailer">Trailer</a>
+          <a href="lore.html#story">The story so far</a>
+          <a href="lore.html#rules">Three rules of Tempest</a>
+        </div>
+      </div>
+      <a href="characters.html" class="active"><small>02</small> Characters</a>
+      <a href="world.html"><small>03</small> World</a>
+    </div>
+
+    <a href="index.html" class="logo"><img src="assets/Splash/rimuwu.png" alt=""> TENSUWA</a>
+
+    <div class="nav-links">
+      <a href="predator.html"><small>04</small> Predator</a>
+      <a href="guild.html"><small>05</small> Guild</a>
+      <a href="credits.html"><small>06</small> Credits</a>
+    </div>
+  </nav>
+
+
+<div class = "sections" id="dossier">
+  <button class = "round" onclick="prev()">&lt;</button>
+
+  <div class = "art">
+      <img id="color" src="assets/Characters/rimuru.png" alt="Color art">
+      <img id="manga" class = "manga" src="assets/Manga/m_rimuru.webp" alt="Manga art">
+  </div>
+
+  <div class = "info">
+      <p id="index">No. 01</p>
+      <h1 id="charName">Rimuwu</h1>
+      <p class = "tag" id="race">Slime - Demon Lord</p>
+      <p class = "quote" id="quote">Let's all get along and have fun!</p>
+
+      <div class = "stat"><p>Power</p><div class = "bar"><div class = "fill"></div></div></div>
+      <div class = "stat"><p>Magic</p><div class = "bar"><div class = "fill"></div></div></div>
+      <div class = "stat"><p>Speed</p><div class = "bar"><div class = "fill"></div></div></div>
+      <div class = "stat"><p>Brains</p><div class = "bar"><div class = "fill"></div></div></div>
+  </div>
+
+  <button class = "round" onclick="next()">&gt;</button>
+</div>
+
+
+<div class = "cards">
+    <div class = "card" onclick="show(0)"><img src="assets/Scene/rimuru.webp" alt="Rimuwu"><p>Rimuwu</p></div>
+    <div class = "card" onclick="show(1)"><img src="assets/Scene/benimaru.webp" alt="Benimaru"><p>Benimaru</p></div>
+    <div class = "card" onclick="show(2)"><img src="assets/Scene/shion.webp" alt="Shion"><p>Shion</p></div>
+    <div class = "card" onclick="show(3)"><img src="assets/Scene/shuna.webp" alt="Shuna"><p>Shuna</p></div>
+    <div class = "card" onclick="show(4)"><img src="assets/Scene/gobta.webp" alt="Gobta"><p>Gobta</p></div>
+    <div class = "card" onclick="show(5)"><img src="assets/Scene/veldora.webp" alt="Veldora"><p>Veldora</p></div>
+</div>
+
+
+<footer class = "footer">
+  <div class = "wave back"></div>
+  <div class = "wave"></div>
+  <div>
+      <h2>To be continued - <a href="world.html">Chapter 03</a></h2>
+      <p>TensuWA, a fan website. Original story by Fuse, Mitz Vah, and Taiki Kawakami / Kodansha.</p>
+  </div>
+  <a href="index.html" class = "button red">Back to cover</a>
+</footer>
+
+<script src="js/common.js"></script>
+<script src="js/characters.js"></script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guild</title>
+    <link rel="stylesheet" href="css/guild.css">
+    <link rel="stylesheet" href="css/transition.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-links left">
+      <div class="dropdown">
+        <a href="lore.html">Lore</a>
+        <div class="menu">
+          <a href="lore.html#forest">Jura Forest</a>
+          <a href="lore.html#manga">Manga volumes</a>
+          <a href="lore.html#trailer">Trailer</a>
+          <a href="lore.html#story">The story so far</a>
+          <a href="lore.html#rules">Three rules</a>
+        </div>
+      </div>
+      <a href="characters.html">Characters</a>
+      <a href="world.html">World</a>
+    </div>
+
+    <a href="index.html" class="logo">TENSUWA</a>
+
+    <div class="nav-links">
+      <a href="predator.html">Predator</a>
+      <a href="guild.html" class="active">Guild</a>
+      <a href="credits.html">Credits</a>
+    </div>
+  </nav>
+
+
+<div class = "sections">
+  <div class = "side">
+      <p class = "bubble" id="shunaSay">Welcome! Please fill in the form.</p>
+      <img src="assets/Scene/shuna.webp" alt="Shuna">
+  </div>
+
+  <form class = "form" id="form" oninput="updateCard()" onsubmit="register(event)">
+      <h2>Adventurer guild</h2>
+
+      <label for="nameInput">Name</label>
+      <input id="nameInput" type="text">
+      <p class = "error" id="nameError"></p>
+
+      <label for="emailInput">Email</label>
+      <input id="emailInput" type="text">
+      <p class = "error" id="emailError"></p>
+
+      <label for="raceInput">Race</label>
+      <select id="raceInput">
+          <option value="">Choose a race</option>
+          <option>Slime</option>
+          <option>Kijin</option>
+          <option>Hobgoblin</option>
+          <option>Human</option>
+          <option>True Dragon</option>
+      </select>
+      <p class = "error" id="raceError"></p>
+
+      <p>Class</p>
+      <label><input type="radio" name="job" value="Swordsman"> Swordsman</label>
+      <label><input type="radio" name="job" value="Mage"> Mage</label>
+      <label><input type="radio" name="job" value="Healer"> Healer</label>
+      <label><input type="radio" name="job" value="Scout"> Scout</label>
+      <p class = "error" id="jobError"></p>
+
+      <label><input type="checkbox" id="oath"> I will follow the three rules of Tempest.</label>
+      <p class = "error" id="oathError"></p>
+
+      <button>Register</button>
+  </form>
+
+  <div class = "guild-card" id="card">
+      <p>Tempest Adventurer Guild <b id="cardId">No. ----</b></p>
+      <img id="avatar" src="assets/Splash/rimuwu.png" alt="Avatar">
+      <p>Name: <b id="cardName">-</b></p>
+      <p>Race: <b id="cardRace">-</b></p>
+      <p>Class: <b id="cardJob">-</b></p>
+      <p>Rank: <b id="cardRank">?</b></p>
+      <div class = "stamp" id="stamp">承認</div>
+  </div>
+</div>
+
+
+<div class = "sections2">
+  <h2>Quest board</h2>
+  <p>Total members: <b id="total">0</b></p>
+  <button onclick="clearBoard()">Clear board</button>
+  <div class = "board" id="board"></div>
+</div>
+
+
+<div class = "footer">
+  <div class = "wave wave2"></div>
+  <div class = "wave"></div>
+  <div>
+      <h2>To be continued - <a href="credits.html">Chapter 06</a></h2>
+      <p>TensuWA, made for the web design project.</p>
+  </div>
+  <a href="index.html" class="back-button">Back to cover</a>
+</div>
+
+<div id="ink"></div>
+<script src="js/transition.js"></script>
+<script src="js/guild.js"></script>
+</body>
+</html>

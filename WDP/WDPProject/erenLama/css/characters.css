@@ -1,0 +1,135 @@
+  body {
+      margin: 0;
+      background: #f3eee6;
+      color: #141414;
+      font-family: "Segoe UI", Arial, sans-serif;
+  }
+
+  .navbar {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 25px;                /* space between the logo and the links */
+      padding: 15px 30px;       /* space inside the box */
+      background: #222;
+      border-radius: 30px;
+  }
+
+  .nav-links {
+      display: flex;
+      gap: 10px;
+      flex: 1;                  /* both sides same width */
+  }
+
+  .left {
+      justify-content: flex-end;
+  }
+
+  .navbar a {
+      color: white;
+      text-decoration: none;
+  }
+
+  .navbar a:hover, .navbar .active {
+      color: tomato;
+  }
+
+  .sections {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 30px 50px;
+      margin: 20px;
+      background-color: grey;   /* characters.js changes this */
+      transition: background-color 0.5s;
+  }
+
+  button {
+      padding: 10px 20px;
+      cursor: pointer;
+  }
+
+  .art {
+      position: relative;       /* so the manga art can sit on top */
+      width: 450px;
+      height: 500px;
+  }
+
+  .art img {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      transition: opacity 0.5s;
+  }
+
+  .art .manga {
+      opacity: 0;
+      filter: grayscale(1);     /* black and white */
+  }
+
+  .art:hover img {
+      opacity: 0;
+  }
+
+  .art:hover .manga {
+      opacity: 1;
+  }
+
+  .info {
+      width: 450px;
+      padding: 20px 30px;
+      background: white;
+      border-radius: 10px;
+  }
+
+  .info p, .info h1 {
+      margin: 5px 0;
+  }
+
+  .info .quote {
+      margin: 15px 0;
+      padding: 15px;
+      background: #f3eee6;
+      border-radius: 30px;
+  }
+
+  .bar {
+      height: 15px;
+      background: lightgrey;
+  }
+
+  .fill {
+      width: 0;
+      height: 100%;
+      background: grey;
+      transition: width 0.5s;
+  }
+
+  .cards {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      margin: 20px;
+  }
+
+  .card {
+      padding: 10px;
+      text-align: center;
+      border-radius: 10px;
+      cursor: pointer;
+  }
+
+  .card img {
+      width: 100px;
+      height: 100px;
+      object-fit: contain;
+  }
+
+  .card p {
+      margin: 5px 0 0;
+  }
+
+  .card:hover, .picked {
+      background: white;
+  }

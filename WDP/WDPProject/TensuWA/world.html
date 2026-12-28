@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>World | TensuWA</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="">
+  <header id="navbar"></header>
+  <main class="world" id="world">
+    <div class="box bg" id="bg"></div>
+    <div class="world-info">
+      <span class="tag" id="locNo"></span>
+      <h1 id="locName"></h1>
+      <p class="card narration" id="narration"></p>
+    </div>
+    <button class="box open-map" id="openMap">OPEN WORLD MAP</button>
+    <div class="thumbs" id="thumbs"></div>
+  </main>
+
+  <div class="map-modal" id="mapModal" hidden>
+    <div class="map" id="map"><div class="box fill">WORLD MAP IMAGE</div></div>
+    <button class="round close" id="closeMap" aria-label="Close map">X</button>
+    <button class="btn clear-pins" id="clearPins">Clear my pins</button>
+    <p class="tag map-hint">Scroll to zoom - drag to move - double click to drop a pin - Esc to close</p>
+  </div>
+  <footer id="footer"></footer>
+  <script src="js/common.js"></script>
+  <script src="js/world.js"></script>
+</body>
+</html>

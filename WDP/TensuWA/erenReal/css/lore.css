@@ -1,0 +1,102 @@
+  .navbar {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 25px;                /* space between the logo and the links */
+      padding: 15px 30px;       /* space inside the box */
+      background: #222;         /* makes the box visible */
+      border-radius: 30px;      /* 2px is almost too small to notice */
+      top: 100px;
+  }
+
+    body {
+      margin: 0;
+      background: #f3eee6;
+      color: #141414;
+      font-family: "Segoe UI", Arial, sans-serif;
+  
+    }
+  .sections {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+    margin: 20px;
+    background-color: grey;
+  }
+
+    .sections2 {
+    display: block;
+    padding: 50px;
+    margin: 20px;
+    background-color: grey;
+  }
+
+  .sections img {
+      width: 300px;
+  }
+
+  .cards {
+      display: flex;
+      flex-direction: row;
+      gap: 100px;
+      margin: auto;
+  }
+
+  .card {
+      text-align: center;
+  }
+
+  .card img {
+      width: 150px;
+      height: 200px;
+      object-fit: contain;
+      border-radius: 10px;
+  }
+
+  .chapter {
+      margin: auto;
+      text-align: center;
+  }
+
+
+  .nav-links {
+      display: flex;
+      gap: 10px;
+      flex: 1;                  /* both sides same width */
+  }
+
+  .left {
+      justify-content: flex-end;
+  }
+
+  .navbar a {
+      color: white;
+      text-decoration: none;
+  }
+
+  .navbar a:hover {
+      color: tomato;
+  }
+
+  .trailer img, .trailer video {
+      width: 800px;
+      height: 450px;
+      background: black;
+  }
+
+  .panels {
+      display: grid;
+      grid-template-columns: 3fr 3fr 3fr;   /* 3 equal columns */
+      gap: 20px;
+      width: 800px;
+  }
+
+  .panel {
+      height: 200px;
+      background: white;
+  }
+
+  .wide {
+      grid-column: span 2;      /* takes 2 columns */
+  }

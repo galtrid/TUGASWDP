@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lore | TensuWA</title>
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/lore.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-links">
+      <div class="dropdown">
+        <a href="lore.html" class="active"><small>01</small> Lore</a>
+        <div class="dropdown-menu">
+          <a href="lore.html#forest">Jura forest</a>
+          <a href="lore.html#manga">Manga volumes</a>
+          <a href="lore.html#trailer">Trailer</a>
+          <a href="lore.html#story">The story so far</a>
+          <a href="lore.html#rules">Three rules of Tempest</a>
+        </div>
+      </div>
+      <a href="characters.html"><small>02</small> Characters</a>
+      <a href="world.html"><small>03</small> World</a>
+    </div>
+
+    <a href="index.html" class="logo"><img src="assets/Splash/rimuwu.png" alt=""> TENSUWA</a>
+
+    <div class="nav-links">
+      <a href="predator.html"><small>04</small> Predator</a>
+      <a href="guild.html"><small>05</small> Guild</a>
+      <a href="credits.html"><small>06</small> Credits</a>
+    </div>
+  </nav>
+
+<div class = "forest" id="forest">
+  <img class = "layer" src="assets/Splash/Mountain.png" alt="">
+  <img class = "layer" src="assets/Splash/Sky.png" alt="">
+  <img class = "layer" src="assets/Splash/Tree.png" alt="">
+  <img class = "layer" src="assets/Splash/Grass2.png" alt="">
+
+  <div class = "text">
+      <p class = "tag">Color page</p>
+      <h1>Jura Forest</h1>
+      <p>Everyone here is alive. Click them!</p>
+  </div>
+
+  <div class = "npc veldora" onclick="veldoraTalk(this)"><img src="assets/Scene/veldora.webp" alt="Veldora"></div>
+
+  <div class = "npc-row">
+      <div class = "npc" onclick="talk(this, 'I will protect Tempest.')"><img src="assets/Scene/benimaru.webp" alt="Benimaru"></div>
+      <div class = "npc" onclick="talk(this, 'Welcome home!')"><img src="assets/Scene/shuna.webp" alt="Shuna"></div>
+      <div class = "npc" onclick="talk(this, 'Let us all get along!')"><img src="assets/Scene/rimuru.webp" alt="Rimuwu"></div>
+      <div class = "npc" onclick="talk(this, 'Lunch is ready!')"><img src="assets/Scene/shion.webp" alt="Shion"></div>
+      <div class = "npc" onclick="talk(this, 'I am on it!')"><img src="assets/Scene/gobta.webp" alt="Gobta"></div>
+  </div>
+
+  <div class = "npc hopper" onclick="talk(this, 'Boing!')"><img src="assets/Manga/slime_alert.webp" alt="Slime"></div>
+
+  <img class = "layer" src="assets/Splash/Grass.png" alt="">
+</div>
+
+
+<div class = "sections">
+  <div class = "chapter">
+      <p class = "tag">Chapter 01</p>
+      <h1>Reborn as a slime</h1>
+      <p>Satoru was always too busy to enjoy the stories he loved. One evening an accident ended his life, and he woke up as a small blue slime in a sealed cave. He took the name Rimuwu, and decided to build a home where every monster can live in peace.</p>
+  </div>
+</div>
+
+
+<div class = "sections" id="manga">
+  <p class = "tag">The manga</p>
+  <h2>Pick a volume</h2>
+  <div class = "volumes">
+      <img class = "volume" onclick="show(0)" src="assets/Manga/vol01.jpg" alt="Volume 1">
+      <img class = "volume" onclick="show(1)" src="assets/Manga/vol02.jpg" alt="Volume 2">
+      <img class = "volume" onclick="show(2)" src="assets/Manga/vol03.jpg" alt="Volume 3">
+      <img class = "volume" onclick="show(3)" src="assets/Manga/vol04.jpg" alt="Volume 4">
+      <img class = "volume" onclick="show(4)" src="assets/Manga/vol05.jpg" alt="Volume 5">
+      <img class = "volume" onclick="show(5)" src="assets/Manga/vol06.jpg" alt="Volume 6">
+      <img class = "volume" onclick="show(6)" src="assets/Manga/vol07.jpg" alt="Volume 7">
+      <img class = "volume" onclick="show(7)" src="assets/Manga/vol08.jpg" alt="Volume 8">
+      <img class = "volume" onclick="show(8)" src="assets/Manga/vol09.jpg" alt="Volume 9">
+      <img class = "volume" onclick="show(9)" src="assets/Manga/vol10.jpg" alt="Volume 10">
+  </div>
+  <div class = "volume-buttons">
+      <button onclick="prev()">Prev</button>
+      <span id="volumeName">Vol. 1</span>
+      <button onclick="next()">Next</button>
+  </div>
+</div>
+
+
+<div class = "sections" id="trailer">
+  <p class = "tag">Trailer</p>
+  <h2>Season 1 trailer</h2>
+  <video src="assets/Video/That%20Time%20I%20Got%20Reincarnated%20as%20a%20Slime%20Season%201%20Trailer.mp4" controls></video>
+</div>
+
+
+<div class = "sections" id="story">
+  <p class = "tag">The story so far</p>
+  <h2>From slime to demon lord</h2>
+  <div class = "panels">
+      <div class = "panel wide"><img src="assets/Scenes/cave.jpg" alt=""><p>He wakes up in the dark. No eyes, no hands. He is a slime!</p></div>
+      <div class = "panel"><img src="assets/Scenes/magicule.jpg" alt=""><p>The cave is full of magic.</p></div>
+      <div class = "panel"><img src="assets/Scenes/shizu.jpg" alt=""><p>He meets Shizu in the forest.</p></div>
+      <div class = "panel wide"><img src="assets/Scenes/ogres.jpg" alt=""><p>The ogres join him, and Tempest starts to grow.</p></div>
+      <div class = "panel wide"><img src="assets/Scenes/ranga.jpg" alt=""><p>Monsters from everywhere now have a place to call home.</p></div>
+      <div class = "panel"><img src="assets/Scenes/diablo.jpg" alt=""><p>A new demon lord gets a new friend.</p></div>
+  </div>
+</div>
+
+
+<div class = "sections" id="rules">
+  <p class = "tag">Rimuwu's rules</p>
+  <h2>Three rules of Tempest</h2>
+  <div class = "rules">
+      <img src="assets/Manga/m_slime.webp" alt="Slime">
+      <div>
+          <p><b>01</b> Do not attack humans.</p>
+          <p><b>02</b> Do not fight among yourselves.</p>
+          <p><b>03</b> Do not look down on other races.</p>
+      </div>
+  </div>
+</div>
+
+
+<footer class = "footer">
+  <div class = "wave back"></div>
+  <div class = "wave"></div>
+  <div>
+      <h2>To be continued - <a href="characters.html">Chapter 02</a></h2>
+      <p>TensuWA, a fan website. Original story by Fuse, Mitz Vah, and Taiki Kawakami / Kodansha.</p>
+  </div>
+  <a href="index.html" class = "button red">Back to cover</a>
+</footer>
+
+<script src="js/common.js"></script>
+<script src="js/lore.js"></script>
+</body>
+</html>

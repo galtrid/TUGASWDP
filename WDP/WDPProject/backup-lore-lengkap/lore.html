@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lore</title>
+    <link rel="stylesheet" href="css/lore.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-links left">
+      <a href="lore.html" class="active">Lore</a>
+      <a href="characters.html">Characters</a>
+      <a href="world.html">World</a>
+    </div>
+
+    <a href="index.html" class="logo">TENSUWA</a>
+
+    <div class="nav-links">
+      <a href="predator.html">Predator</a>
+      <a href="guild.html">Guild</a>
+      <a href="credits.html">Credits</a>
+    </div>
+  </nav>
+
+
+<div class = "forest" onmousemove="moveForest(event)">
+  <img class = "layer" src="../assets/Splash/Mountain.png" alt="">
+  <img class = "layer" src="../assets/Splash/Sky.png" alt="">
+  <img class = "layer" src="../assets/Splash/Tree.png" alt="">
+  <img class = "layer" src="../assets/Splash/Grass2.png" alt="">
+
+  <div class = "text">
+      <p class = "tag">Color page</p>
+      <h1>Jura Forest</h1>
+      <p>Everyone here is alive. Click them.</p>
+  </div>
+
+  <div class = "veldora" onclick="talk(this); shake()">
+      <p class = "bubble">Kwahaha!</p>
+      <img src="../assets/Scene/veldora.webp" alt="Veldora">
+  </div>
+
+  <div class = "cards">
+      <div class = "card" onclick="talk(this)"><p class = "bubble">I will protect Tempest.</p><img src="../assets/Scene/benimaru.webp" alt="Benimaru"></div>
+      <div class = "card" onclick="talk(this)"><p class = "bubble">Welcome!</p><img src="../assets/Scene/shuna.webp" alt="Shuna"></div>
+      <div class = "card" onclick="talk(this)"><p class = "bubble">Let's get along.</p><img src="../assets/Scene/rimuru.webp" alt="Rimuwu"></div>
+      <div class = "card" onclick="talk(this)"><p class = "bubble">Lunch is ready!</p><img src="../assets/Scene/shion.webp" alt="Shion"></div>
+      <div class = "card" onclick="talk(this)"><p class = "bubble">I'm on it!</p><img src="../assets/Scene/gobta.webp" alt="Gobta"></div>
+  </div>
+
+  <div class = "slime" onclick="talk(this)">
+      <p class = "bubble">Boing!</p>
+      <img src="../assets/Manga/slime_alert.webp" alt="Slime">
+  </div>
+
+  <img class = "layer front" src="../assets/Splash/Grass.png" alt="">
+</div>
+
+
+<div class = "sections">
+  <div class = "chapter">
+      <p class = "tag">Chapter 01</p>
+      <h2>That time I got reincarnated as a slime</h2>
+      <p>A tired office worker loses his life and wakes up in a sealed cave, reborn as a small blue slime. This is how he builds a home for every monster.</p>
+  </div>
+</div>
+
+
+<div class = "sections">
+  <div class = "chapter">
+      <p class = "tag">The manga</p>
+      <h2>Pick a volume</h2>
+      <div class = "volumes" id="volumes"></div>
+      <button onclick="prev()">Prev</button>
+      <b id="volumeName">Vol. 1</b>
+      <button onclick="next()">Next</button>
+  </div>
+</div>
+
+
+<div class = "sections">
+  <div class = "chapter trailer">
+      <p class = "tag">Trailer</p>
+      <h2>Season 1 trailer</h2>
+      <video src="../assets/Video/That%20Time%20I%20Got%20Reincarnated%20as%20a%20Slime%20Season%201%20Trailer.mp4" controls></video>
+  </div>
+</div>
+
+
+<div class = "sections">
+  <div class = "chapter">
+      <p class = "tag">The story so far</p>
+      <h2>From slime to demon lord</h2>
+      <div class = "panels">
+          <div class = "panel wide"><img src="../assets/Scenes/cave.jpg" alt="Slime in a cave"><p>He wakes up in the dark. No eyes. No hands. He is a slime.</p></div>
+          <div class = "panel"><img src="../assets/World/cave.jpg" alt="Sealed cave"><p>Deep in the cave, he befriends Veldora.</p></div>
+          <div class = "panel"><img src="../assets/Scenes/shizu.jpg" alt="Shizu's mask"><p>In the forest, he meets Shizu.</p></div>
+          <div class = "panel wide"><img src="../assets/Scenes/ogres.jpg" alt="The ogres"><p>The ogres join him, and a home for monsters begins.</p></div>
+      </div>
+  </div>
+</div>
+
+
+<div class = "sections2">
+  <p class = "tag">Rimuwu's rules</p>
+  <h2>Three rules of Tempest</h2>
+  <div class = "rules">
+    <img src="../assets/Manga/m_slime.webp" alt="Slime">
+    <div class = "rules-text">
+        <p>1. Do not attack humans.</p>
+        <p>2. Do not fight among yourselves.</p>
+        <p>3. Do not look down on other races.</p>
+    </div>
+  </div>
+</div>
+<script src="js/lore.js"></script>
+</body>
+</html>

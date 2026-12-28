@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guild | TensuWA</title>
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/guild.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-links">
+      <div class="dropdown">
+        <a href="lore.html"><small>01</small> Lore</a>
+        <div class="dropdown-menu">
+          <a href="lore.html#forest">Jura forest</a>
+          <a href="lore.html#manga">Manga volumes</a>
+          <a href="lore.html#trailer">Trailer</a>
+          <a href="lore.html#story">The story so far</a>
+          <a href="lore.html#rules">Three rules of Tempest</a>
+        </div>
+      </div>
+      <a href="characters.html"><small>02</small> Characters</a>
+      <a href="world.html"><small>03</small> World</a>
+    </div>
+
+    <a href="index.html" class="logo"><img src="assets/Splash/rimuwu.png" alt=""> TENSUWA</a>
+
+    <div class="nav-links">
+      <a href="predator.html"><small>04</small> Predator</a>
+      <a href="guild.html" class="active"><small>05</small> Guild</a>
+      <a href="credits.html"><small>06</small> Credits</a>
+    </div>
+  </nav>
+
+
+<div class = "sections">
+  <div class = "side">
+      <p class = "bubble" id="shunaSay">Welcome! Please fill in the form.</p>
+      <img src="assets/Scene/shuna.webp" alt="Shuna">
+  </div>
+
+  <form class = "form" id="form" oninput="updateCard()" onsubmit="register(event)">
+      <p class = "tag">Chapter 05</p>
+      <h2>Adventurer guild</h2>
+
+      <label for="nameInput">Name</label>
+      <input id="nameInput" type="text">
+      <p class = "error" id="nameError"></p>
+
+      <label for="emailInput">Email</label>
+      <input id="emailInput" type="text">
+      <p class = "error" id="emailError"></p>
+
+      <label for="raceInput">Race</label>
+      <select id="raceInput">
+          <option value="">Choose a race</option>
+          <option>Slime</option>
+          <option>Kijin</option>
+          <option>Hobgoblin</option>
+          <option>Human</option>
+          <option>True Dragon</option>
+      </select>
+      <p class = "error" id="raceError"></p>
+
+      <p class = "label">Class</p>
+      <div class = "jobs">
+      <label><input type="radio" name="job" value="Swordsman"> Swordsman</label>
+      <label><input type="radio" name="job" value="Mage"> Mage</label>
+      <label><input type="radio" name="job" value="Healer"> Healer</label>
+      <label><input type="radio" name="job" value="Scout"> Scout</label>
+      </div>
+      <p class = "error" id="jobError"></p>
+
+      <label><input type="checkbox" id="oath"> I will follow the three rules of Tempest.</label>
+      <p class = "error" id="oathError"></p>
+
+      <button class = "red">Register</button>
+  </form>
+
+  <div class = "guild-card" id="card">
+      <p>Tempest Adventurer Guild <b id="cardId">No. ----</b></p>
+      <img id="avatar" src="assets/Splash/rimuwu.png" alt="Avatar">
+      <p>Name: <b id="cardName">-</b></p>
+      <p>Race: <b id="cardRace">-</b></p>
+      <p>Class: <b id="cardJob">-</b></p>
+      <p>Rank: <b id="cardRank">?</b></p>
+      <div class = "stamp" id="stamp">承認</div>
+  </div>
+</div>
+
+
+<div class = "sections2">
+  <h2>Quest board</h2>
+  <p>Total members: <b id="total">0</b></p>
+  <button onclick="clearBoard()">Clear board</button>
+  <div class = "board" id="board"></div>
+</div>
+
+
+<footer class = "footer">
+  <div class = "wave back"></div>
+  <div class = "wave"></div>
+  <div>
+      <h2>To be continued - <a href="credits.html">Chapter 06</a></h2>
+      <p>TensuWA, a fan website. Original story by Fuse, Mitz Vah, and Taiki Kawakami / Kodansha.</p>
+  </div>
+  <a href="index.html" class = "button red">Back to cover</a>
+</footer>
+
+<script src="js/common.js"></script>
+<script src="js/guild.js"></script>
+</body>
+</html>

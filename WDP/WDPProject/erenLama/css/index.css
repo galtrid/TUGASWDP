@@ -1,0 +1,21 @@
+  body {
+      background-image: url("../assets/Splash/Grass.png"), url("../assets/Splash/Grass2.png"), url("../assets/Splash/Tree.png"), url("../assets/Splash/Sky.png"), url("../assets/Splash/Mountain.png");
+      background-size: cover;
+
+  }
+
+  .img-btn {
+      position: absolute;
+      left: 50%;  /* x: bigger = further right */
+      top: 25%;   /* y: bigger = further down */
+  }
+
+  .img-btn img {
+      display: block;
+      width: 200px;
+      transition: transform 0.2s;
+  }
+
+  .img-btn:hover img {
+      transform: scale(1.05);
+  }

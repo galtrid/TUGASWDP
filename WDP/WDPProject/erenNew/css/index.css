@@ -1,0 +1,76 @@
+  .cover {
+      position: relative;
+      height: 100vh;
+      overflow: hidden;
+      background: #141414;
+  }
+
+  .layer {
+      position: absolute;
+      left: -5%;
+      top: -5%;
+      width: 110%;
+      height: 110%;
+      object-fit: cover;
+      pointer-events: none;
+  }
+
+  .title {
+      top: 9%;
+      height: auto;
+      margin: 0;
+      color: #fff3df;
+      font-family: Electro, sans-serif;
+      font-size: 10vw;
+      font-style: normal;
+      text-align: center;
+  }
+
+  .slime-box {
+      display: flex;
+      justify-content: center;
+      align-items: flex-end;
+      padding-bottom: 15vh;
+  }
+
+  .slime {
+      padding: 0;
+      background: none;
+      border: none;
+      box-shadow: none;
+      pointer-events: auto;
+  }
+
+  .slime img {
+      display: block;
+      height: 42vh;
+  }
+
+  .leap img {
+      animation: leap 0.9s ease-in forwards;
+  }
+
+  @keyframes leap {
+      40% { transform: translateY(8%) scale(1.2, 0.75); }
+      100% { transform: translateY(-20%) scale(7); }
+  }
+
+  .top {
+      position: absolute;
+      left: 50%;
+      top: 25px;
+      transform: translateX(-50%);
+      white-space: nowrap;
+  }
+
+  .hint {
+      position: absolute;
+      bottom: 20px;
+      width: 100%;
+      margin: 0;
+      color: lightgrey;
+      text-align: center;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      pointer-events: none;
+  }

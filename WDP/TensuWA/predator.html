@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Predator | TensuWA</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="">
+  <header id="navbar"></header>
+  <main class="dark">
+    <section class="wrap">
+      <span class="tag">Chapter 04</span><h1>Predator</h1>
+      <div class="hud"><span>Score <b id="score">0</b></span><span>Best <b id="best">0</b></span><span>Combo <b id="combo">0</b></span><span>Level <b id="level">1</b></span><span>Lives <b id="lives">3</b></span></div>
+      <div class="arena">
+        <div><p class="bubble" id="shunaSay">Good luck!</p><div class="box side">SHUNA</div></div>
+        <div class="screen"><canvas id="game" width="800" height="450"></canvas><button class="btn red" id="startGame">Start</button></div>
+        <div><p class="bubble" id="beniSay">Show them!</p><div class="box side">BENIMARU</div></div>
+      </div>
+      <p class="center">Great Sage: <span id="sage">Move with the left and right arrow keys.</span></p>
+    </section>
+
+    <section class="wrap"><div class="box flyby">VELDORA &amp; RANGA FLYBY</div></section>
+
+    <section class="wrap">
+      <h2>Great Sage skills</h2>
+      <div class="filters">
+        <input id="search" type="text" placeholder="Search skill or user..." aria-label="Search skills">
+        <div id="tiers"></div>
+      </div>
+      <div class="skills" id="skills"></div>
+    </section>
+  </main>
+  <footer id="footer"></footer>
+  <script src="js/common.js"></script>
+  <script src="js/predator.js"></script>
+</body>
+</html>

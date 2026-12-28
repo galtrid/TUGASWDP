@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World | TensuWA</title>
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/world.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-links">
+      <div class="dropdown">
+        <a href="lore.html"><small>01</small> Lore</a>
+        <div class="dropdown-menu">
+          <a href="lore.html#forest">Jura forest</a>
+          <a href="lore.html#manga">Manga volumes</a>
+          <a href="lore.html#trailer">Trailer</a>
+          <a href="lore.html#story">The story so far</a>
+          <a href="lore.html#rules">Three rules of Tempest</a>
+        </div>
+      </div>
+      <a href="characters.html"><small>02</small> Characters</a>
+      <a href="world.html" class="active"><small>03</small> World</a>
+    </div>
+
+    <a href="index.html" class="logo"><img src="assets/Splash/rimuwu.png" alt=""> TENSUWA</a>
+
+    <div class="nav-links">
+      <a href="predator.html"><small>04</small> Predator</a>
+      <a href="guild.html"><small>05</small> Guild</a>
+      <a href="credits.html"><small>06</small> Credits</a>
+    </div>
+  </nav>
+
+
+<div class = "world" id="world">
+  <img class = "bg" src="assets/World/cave.jpg" alt="Sealed Cave">
+  <img class = "bg" src="assets/World/forest.jpg" alt="Great Forest of Jura">
+  <img class = "bg" src="assets/World/tempest.jpg" alt="Tempest">
+  <img class = "bg" src="assets/World/dwargon.jpg" alt="Dwargon">
+  <img class = "bg" src="assets/World/eurazania.jpg" alt="Eurazania">
+  <img class = "bg" src="assets/World/ingrassia.jpg" alt="Ingrassia">
+  <img class = "bg" src="assets/World/ruberios.jpg" alt="Ruberios">
+
+  <div class = "text">
+      <p class = "tag" id="count">Location 1 / 7</p>
+      <h1 id="placeName">Sealed Cave</h1>
+      <p class = "story" id="story"></p>
+  </div>
+
+  <button class = "map-button" onclick="openMap()"><img src="assets/World/map.jpg" alt=""> Open world map</button>
+
+  <div class = "cards">
+      <div class = "card" onclick="show(0)"><img src="assets/World/cave.jpg" alt=""><p>Sealed Cave</p></div>
+      <div class = "card" onclick="show(1)"><img src="assets/World/forest.jpg" alt=""><p>Great Forest of Jura</p></div>
+      <div class = "card" onclick="show(2)"><img src="assets/World/tempest.jpg" alt=""><p>Tempest</p></div>
+      <div class = "card" onclick="show(3)"><img src="assets/World/dwargon.jpg" alt=""><p>Dwargon</p></div>
+      <div class = "card" onclick="show(4)"><img src="assets/World/eurazania.jpg" alt=""><p>Eurazania</p></div>
+      <div class = "card" onclick="show(5)"><img src="assets/World/ingrassia.jpg" alt=""><p>Ingrassia</p></div>
+      <div class = "card" onclick="show(6)"><img src="assets/World/ruberios.jpg" alt=""><p>Ruberios</p></div>
+  </div>
+</div>
+
+
+<div class = "map-box" id="mapBox" onwheel="zoomMap(event)" onmousedown="startDrag(event)" onmousemove="dragMap(event)" onmouseup="stopDrag()" onmouseleave="stopDrag()">
+  <div class = "map" id="map" ondblclick="dropPin(event)">
+      <img src="assets/World/map.jpg" alt="World map" draggable="false">
+      <div id="pins"></div>
+  </div>
+
+  <div class = "map-buttons">
+      <button onclick="clearPins()">Clear my pins</button>
+      <button onclick="closeMap()">Close</button>
+  </div>
+  <p class = "hint">Scroll to zoom - drag to move - double click to drop a pin - Esc to close</p>
+</div>
+
+
+<footer class = "footer">
+  <div class = "wave back"></div>
+  <div class = "wave"></div>
+  <div>
+      <h2>To be continued - <a href="predator.html">Chapter 04</a></h2>
+      <p>TensuWA, a fan website. Original story by Fuse, Mitz Vah, and Taiki Kawakami / Kodansha.</p>
+  </div>
+  <a href="index.html" class = "button red">Back to cover</a>
+</footer>
+
+<script src="js/common.js"></script>
+<script src="js/world.js"></script>
+</body>
+</html>

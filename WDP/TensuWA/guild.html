@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guild | TensuWA</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="">
+  <header id="navbar"></header>
+  <main class="wrap page-top">
+    <span class="tag">Chapter 05</span><h1>Adventurer guild</h1>
+    <div class="guild">
+      <div><p class="bubble" id="shunaSay">Welcome! Please fill in the form.</p><div class="box side">SHUNA</div></div>
+
+      <form class="card" id="form" novalidate>
+        <label for="name">Name</label><input id="name" type="text"><p class="error" id="nameError"></p>
+        <label for="email">Email</label><input id="email" type="text"><p class="error" id="emailError"></p>
+        <label for="race">Race</label>
+        <select id="race"><option value="">Choose a race</option><option>Slime</option><option>Kijin</option><option>Hobgoblin</option><option>Human</option><option>True Dragon</option></select><p class="error" id="raceError"></p>
+        <fieldset><legend>Class</legend>
+          <label><input type="radio" name="job" value="Swordsman"> Swordsman</label>
+          <label><input type="radio" name="job" value="Mage"> Mage</label>
+          <label><input type="radio" name="job" value="Healer"> Healer</label>
+          <label><input type="radio" name="job" value="Scout"> Scout</label>
+        </fieldset><p class="error" id="jobError"></p>
+        <label><input type="checkbox" id="oath"> I will follow the three rules of Tempest.</label><p class="error" id="oathError"></p>
+        <button class="btn red" type="submit">Register</button>
+      </form>
+
+      <aside class="card guild-card" id="card">
+        <p>Tempest Adventurer Guild <b id="cardId">No. ----</b></p>
+        <div class="box avatar" id="avatar">AVATAR</div>
+        <p>Name: <b id="cardName">-</b></p><p>Race: <b id="cardRace">-</b></p><p>Class: <b id="cardJob">-</b></p><p>Rank: <b id="cardRank">?</b></p>
+        <span class="stamp" id="stamp" hidden>承認</span>
+      </aside>
+    </div>
+
+    <section>
+      <h2>Quest board</h2>
+      <p>Total members: <b id="total">0</b> <button class="btn" id="clearBoard">Clear board</button></p>
+      <div class="skills" id="board"></div>
+    </section>
+  </main>
+  <footer id="footer"></footer>
+  <script src="js/common.js"></script>
+  <script src="js/guild.js"></script>
+</body>
+</html>

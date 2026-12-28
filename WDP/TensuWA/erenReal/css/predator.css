@@ -1,0 +1,167 @@
+  body {
+      margin: 0;
+      background: #f3eee6;
+      color: #141414;
+      font-family: "Segoe UI", Arial, sans-serif;
+  }
+
+  .navbar {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 25px;                /* space between the logo and the links */
+      padding: 15px 30px;       /* space inside the box */
+      background: #222;
+      border-radius: 30px;
+  }
+
+  .nav-links {
+      display: flex;
+      gap: 10px;
+      flex: 1;                  /* both sides same width */
+  }
+
+  .left {
+      justify-content: flex-end;
+  }
+
+  .navbar a {
+      color: white;
+      text-decoration: none;
+  }
+
+  .navbar a:hover, .navbar .active {
+      color: tomato;
+  }
+
+  .sections2 {
+      display: block;
+      padding: 30px 50px;
+      margin: 20px;
+      background-color: grey;
+  }
+
+  .sections2 h1, .sections2 h2 {
+      margin: 0 0 10px;
+  }
+
+  button {
+      padding: 10px 20px;
+      cursor: pointer;
+  }
+
+  .score {
+      display: flex;
+      justify-content: space-between;
+      padding: 0 30px;
+      background: #222;
+      color: white;
+  }
+
+  .arena {
+      display: flex;
+      justify-content: center;
+      align-items: flex-end;
+      gap: 30px;
+      margin-top: 20px;
+  }
+
+  .side {
+      width: 150px;
+      text-align: center;
+  }
+
+  .side img {
+      width: 150px;
+      height: 300px;
+      object-fit: contain;
+  }
+
+  .bubble {
+      padding: 10px;
+      background: white;
+      border-radius: 20px;
+  }
+
+  .game {
+      position: relative;       /* so the start button can sit in the middle */
+  }
+
+  canvas {
+      display: block;
+      background-image: url("../../assets/World/cave.jpg");
+      background-size: cover;
+  }
+
+  #startButton {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      font-size: 25px;
+  }
+
+  .sage {
+      padding: 15px;
+      background: #222;
+      color: white;
+      text-align: center;
+  }
+
+  /* predator.js moves them when you scroll */
+  .flyby {
+      position: relative;
+      height: 600px;
+      margin: 20px;
+      background: #101830;
+      color: white;
+      text-align: center;
+      overflow: hidden;
+  }
+
+  .flyby img {
+      position: absolute;
+      width: 500px;
+  }
+
+  #veldora {
+      top: 80px;
+      left: 100%;
+  }
+
+  #ranga {
+      bottom: 20px;
+      left: -500px;
+      transform: scaleX(-1);    /* face the right */
+  }
+
+  #search {
+      width: 300px;
+      padding: 10px;
+  }
+
+  .picked {
+      background: #222;
+      color: white;
+  }
+
+  .skills {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr 1fr;   /* 4 equal columns */
+      gap: 20px;
+      margin-top: 20px;
+  }
+
+  .skill {
+      padding: 20px;
+      background: white;
+  }
+
+  .skill h3 {
+      margin: 10px 0;
+  }
+
+  .locked {
+      background: lightgrey;
+      color: dimgrey;
+  }

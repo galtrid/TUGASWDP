@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World</title>
+    <link rel="stylesheet" href="css/world.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-links left">
+      <a href="lore.html">Lore</a>
+      <a href="characters.html">Characters</a>
+      <a href="world.html" class="active">World</a>
+    </div>
+
+    <a href="index.html" class="logo">TENSUWA</a>
+
+    <div class="nav-links">
+      <a href="predator.html">Predator</a>
+      <a href="guild.html">Guild</a>
+      <a href="credits.html">Credits</a>
+    </div>
+  </nav>
+
+
+<div class = "world">
+  <img class = "bg" src="assets/World/cave.jpg" alt="Sealed Cave">
+  <img class = "bg" src="assets/World/forest.jpg" alt="Great Forest of Jura">
+  <img class = "bg" src="assets/World/tempest.jpg" alt="Tempest">
+  <img class = "bg" src="assets/World/dwargon.jpg" alt="Dwargon">
+  <img class = "bg" src="assets/World/eurazania.jpg" alt="Eurazania">
+  <img class = "bg" src="assets/World/ingrassia.jpg" alt="Ingrassia">
+  <img class = "bg" src="assets/World/ruberios.jpg" alt="Ruberios">
+
+  <div class = "text">
+      <p id="count">Location 1 / 7</p>
+      <h1 id="placeName">Sealed Cave</h1>
+      <p class = "story" id="story"></p>
+      <button onclick="openMap()">Open world map</button>
+  </div>
+
+  <div class = "cards">
+      <div class = "card" onclick="show(0)"><img src="assets/World/cave.jpg" alt=""><p>Sealed Cave</p></div>
+      <div class = "card" onclick="show(1)"><img src="assets/World/forest.jpg" alt=""><p>Great Forest of Jura</p></div>
+      <div class = "card" onclick="show(2)"><img src="assets/World/tempest.jpg" alt=""><p>Tempest</p></div>
+      <div class = "card" onclick="show(3)"><img src="assets/World/dwargon.jpg" alt=""><p>Dwargon</p></div>
+      <div class = "card" onclick="show(4)"><img src="assets/World/eurazania.jpg" alt=""><p>Eurazania</p></div>
+      <div class = "card" onclick="show(5)"><img src="assets/World/ingrassia.jpg" alt=""><p>Ingrassia</p></div>
+      <div class = "card" onclick="show(6)"><img src="assets/World/ruberios.jpg" alt=""><p>Ruberios</p></div>
+  </div>
+</div>
+
+
+<div class = "map-box" id="mapBox" onwheel="zoomMap(event)" onmousedown="startDrag(event)" onmousemove="dragMap(event)" onmouseup="stopDrag()" onmouseleave="stopDrag()">
+  <div class = "map" id="map" ondblclick="dropPin(event)">
+      <img src="assets/World/map.jpg" alt="World map" draggable="false">
+      <div id="pins"></div>
+  </div>
+
+  <div class = "map-buttons">
+      <button onclick="clearPins()">Clear my pins</button>
+      <button onclick="closeMap()">Close</button>
+  </div>
+  <p class = "hint">Scroll to zoom - drag to move - double click to drop a pin - Esc to close</p>
+</div>
+<script src="js/world.js"></script>
+</body>
+</html>
